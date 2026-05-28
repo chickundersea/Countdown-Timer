@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>計時器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- 頂部工具列 -->
+    <div id="titlebar">
+      <div class="mode-tabs">
+        <button class="mode-tab active" id="tab-countdown">倒數</button>
+        <button class="mode-tab" id="tab-stopwatch">碼錶</button>
+      </div>
+      <div class="win-controls">
+        <button class="win-btn" id="btn-settings" title="設定">⚙</button>
+        <button class="win-btn" id="btn-minimize" title="最小化">−</button>
+        <button class="win-btn" id="btn-close" title="關閉">✕</button>
+      </div>
+    </div>
+
+    <!-- 計時顯示 -->
+    <div id="timer-display">
+      <span id="time-value">00:00</span>
+    </div>
+
+    <!-- 底部控制 -->
+    <div id="controls">
+      <div id="time-input-row">
+        <input type="text" id="time-input" placeholder="mm:ss 或 hh:mm:ss" maxlength="8">
+        <button id="btn-set">設定</button>
+      </div>
+      <div id="action-row">
+        <button class="ctrl-btn" id="btn-start">▶ 開始</button>
+        <button class="ctrl-btn" id="btn-reset">↺ 重設</button>
+      </div>
+    </div>
+
+    <!-- 設定面板（覆蓋層） -->
+    <div id="settings-panel">
+      <h3>樣式設定</h3>
+
+      <div class="setting-row">
+        <label>背景顏色</label>
+        <input type="color" id="set-bg-color" value="#141414">
+      </div>
+
+      <div class="setting-row">
+        <label>背景透明度</label>
+        <input type="range" id="set-bg-opacity" min="10" max="100" value="88">
+        <span id="opacity-val" style="font-size:11px;min-width:30px;color:rgba(255,255,255,0.6)">88%</span>
+      </div>
+
+      <div class="setting-row">
+        <label>文字顏色</label>
+        <input type="color" id="set-text-color" value="#ffffff">
+      </div>
+
+      <div class="setting-row">
+        <label>字型</label>
+        <select id="set-font">
+          <option value="'Courier New', monospace">Courier New</option>
+          <option value="'Arial', sans-serif">Arial</option>
+          <option value="'Georgia', serif">Georgia</option>
+          <option value="'Helvetica Neue', sans-serif">Helvetica Neue</option>
+          <option value="'SF Mono', monospace">SF Mono</option>
+        </select>
+      </div>
+
+      <div class="setting-row">
+        <label>字體大小</label>
+        <input type="range" id="set-font-size" min="24" max="72" value="40">
+        <span id="fontsize-val" style="font-size:11px;min-width:30px;color:rgba(255,255,255,0.6)">40px</span>
+      </div>
+
+      <button id="btn-close-settings">完成</button>
+    </div>
+
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

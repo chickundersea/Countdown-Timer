@@ -1,0 +1,12 @@
+{
+  "name": "countdown-timer",
+  "version": "1.0.0",
+  "description": "懸浮桌面計時器",
+  "main": "main.js",
+  "scripts": {
+    "start": "env -u ELECTRON_RUN_AS_NODE electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}
